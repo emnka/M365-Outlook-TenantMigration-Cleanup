@@ -1,1 +1,7 @@
-@echo off\r\nREM ============================================\r\nREM Outlook Tenant-to-Tenant Migration Cleanup\r\nREM ============================================\r\n\r\nPowerShell.exe -ExecutionPolicy Bypass -File "%~dp0OutlookTenantCleanup_v3.ps1"\r\npause\r\n
+@echo off
+REM ============================================
+REM Outlook Tenant-to-Tenant Migration Cleanup
+REM ============================================
+
+PowerShell.exe -ExecutionPolicy Bypass -File "%~dp0OutlookTenantCleanup_v3.ps1"
+pause

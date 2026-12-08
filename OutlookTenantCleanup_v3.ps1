@@ -1,3 +1,5 @@
+<# =====================================================================
+OutlookTenantCleanup_v3.ps1
 Enterprise Microsoft 365 Tenant-to-Tenant Migration Cleanup Tool
 
 Author  : Internal IT / M365 Administration
